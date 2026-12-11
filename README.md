@@ -50,7 +50,7 @@ I enjoy solving everyday problems through code. My featured projects include a n
 ## 📫 Connect With Me
 
 - **Email**: [rekibuddin780@gmail.com](mailto:rekibuddin780@gmail.com)
-- **GitHub**: [@Rekibx](https://github.com/Rekibx)
+- **GitHub**: [@riki5_5](https://github.com/Rekibx)
 
 ---
 *Built with ❤️ by Riki. Open to hire and collaborate!*
